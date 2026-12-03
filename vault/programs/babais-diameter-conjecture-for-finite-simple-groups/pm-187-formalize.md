@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Babai's
 ### Unlocks
 
 - [[programs/babais-diameter-conjecture-for-finite-simple-groups/pm-187-frontier|Map barriers, subcases & attack frontier for Babai's diameter conjecture for nonabelian finite simple groups]]
+- [[programs/babais-diameter-conjecture-for-finite-simple-groups/frt_6c78d28122fc|Push the frontier: Babai's diameter conjecture for nonabelian finite simple groups]]
 
 <!-- agihome:end -->
 

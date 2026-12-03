@@ -30,6 +30,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 
 - [[programs/babais-diameter-conjecture-for-finite-simple-groups/pm-187-formalize|Formalize Babai's diameter conjecture for nonabelian finite simple groups in Lean 4]]
 
+### Unlocks
+
+- [[programs/babais-diameter-conjecture-for-finite-simple-groups/frt_6c78d28122fc|Push the frontier: Babai's diameter conjecture for nonabelian finite simple groups]]
+
 <!-- agihome:end -->
 
 ## Notes
