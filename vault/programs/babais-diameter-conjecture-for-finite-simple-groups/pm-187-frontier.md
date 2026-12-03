@@ -4,7 +4,7 @@ type: step
 program: "babais-diameter-conjecture-for-finite-simple-groups"
 title: "Map barriers, subcases & attack frontier for Babai's diameter conjecture for nonabelian finite simple groups"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 30
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/babais-diameter-conjecture-for-finite-simple-gr
 tags:
   - agihome/step
   - agihome/program/babais-diameter-conjecture-for-finite-simple-groups
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Map barriers, subcases & attack frontier for Babai's diameter conjecture for nonabelian finite simple groups
 
-Program: [[programs/babais-diameter-conjecture-for-finite-simple-groups/index|Babai's diameter conjecture for nonabelian finite simple groups]] · Status: `open` · Kind: `think` · Weight: 30
+Program: [[programs/babais-diameter-conjecture-for-finite-simple-groups/index|Babai's diameter conjecture for nonabelian finite simple groups]] · Status: `verified` · Kind: `think` · Weight: 30
 
 ## Statement
 

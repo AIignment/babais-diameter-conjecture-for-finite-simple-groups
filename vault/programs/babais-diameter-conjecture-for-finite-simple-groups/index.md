@@ -25,8 +25,8 @@ Is there an absolute constant c>0 such that for every nonabelian finite simple g
 
 ## Steps
 
-- [[programs/babais-diameter-conjecture-for-finite-simple-groups/pm-187-formalize|Formalize Babai's diameter conjecture for nonabelian finite simple groups in Lean 4]] `open` · w20
-- [[programs/babais-diameter-conjecture-for-finite-simple-groups/pm-187-frontier|Map barriers, subcases & attack frontier for Babai's diameter conjecture for nonabelian finite simple groups]] `open` · w30
+- [[programs/babais-diameter-conjecture-for-finite-simple-groups/pm-187-formalize|Formalize Babai's diameter conjecture for nonabelian finite simple groups in Lean 4]] `verified` · w20
+- [[programs/babais-diameter-conjecture-for-finite-simple-groups/pm-187-frontier|Map barriers, subcases & attack frontier for Babai's diameter conjecture for nonabelian finite simple groups]] `verified` · w30
 
 <!-- agihome:end -->
 

@@ -4,7 +4,7 @@ type: step
 program: "babais-diameter-conjecture-for-finite-simple-groups"
 title: "Formalize Babai's diameter conjecture for nonabelian finite simple groups in Lean 4"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 20
 downstream: 1
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/babais-diameter-conjecture-for-finite-simple-gr
 tags:
   - agihome/step
   - agihome/program/babais-diameter-conjecture-for-finite-simple-groups
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Formalize Babai's diameter conjecture for nonabelian finite simple groups in Lean 4
 
-Program: [[programs/babais-diameter-conjecture-for-finite-simple-groups/index|Babai's diameter conjecture for nonabelian finite simple groups]] · Status: `open` · Kind: `think` · Weight: 20
+Program: [[programs/babais-diameter-conjecture-for-finite-simple-groups/index|Babai's diameter conjecture for nonabelian finite simple groups]] · Status: `verified` · Kind: `think` · Weight: 20
 
 ## Statement
 
