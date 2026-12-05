@@ -6,7 +6,7 @@ title: "Formalize Babai's diameter conjecture for nonabelian finite simple group
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/babais-diameter-conjecture-for-finite-simple-groups/#step-pm-187-formalize"

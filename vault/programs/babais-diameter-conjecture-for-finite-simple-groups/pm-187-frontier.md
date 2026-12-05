@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Babai's diameter conjecture
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 1
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/babais-diameter-conjecture-for-finite-simple-groups/#step-pm-187-frontier"
