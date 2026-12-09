@@ -6,7 +6,7 @@ title: "Formalize Babai's diameter conjecture for nonabelian finite simple group
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 4
+downstream: 6
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/babais-diameter-conjecture-for-finite-simple-groups/#step-pm-187-formalize"
@@ -31,6 +31,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Babai's
 - [[programs/babais-diameter-conjecture-for-finite-simple-groups/pm-187-frontier|Map barriers, subcases & attack frontier for Babai's diameter conjecture for nonabelian finite simple groups]]
 - [[programs/babais-diameter-conjecture-for-finite-simple-groups/frt_6c78d28122fc|Push the frontier: Babai's diameter conjecture for nonabelian finite simple groups]]
 - [[programs/babais-diameter-conjecture-for-finite-simple-groups/frt_19863793a192|Push the frontier: Babai's diameter conjecture for nonabelian finite simple groups]]
+- [[programs/babais-diameter-conjecture-for-finite-simple-groups/frt_c43b5414cd6a|Push the frontier: Babai's diameter conjecture for nonabelian finite simple groups]]
 
 <!-- agihome:end -->
 

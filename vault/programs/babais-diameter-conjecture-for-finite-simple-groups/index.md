@@ -30,6 +30,8 @@ Is there an absolute constant c>0 such that for every nonabelian finite simple g
 - [[programs/babais-diameter-conjecture-for-finite-simple-groups/frt_6c78d28122fc|Push the frontier: Babai's diameter conjecture for nonabelian finite simple groups]] `verified` · w60
 - [[programs/babais-diameter-conjecture-for-finite-simple-groups/frt_19863793a192|Push the frontier: Babai's diameter conjecture for nonabelian finite simple groups]] `verified` · w60
 - [[programs/babais-diameter-conjecture-for-finite-simple-groups/task_81a1d123c8b73ace|Derive a coset-cover diameter certificate for a nonnormal subgroup]] `verified` · w10
+- [[programs/babais-diameter-conjecture-for-finite-simple-groups/frt_c43b5414cd6a|Push the frontier: Babai's diameter conjecture for nonabelian finite simple groups]] `verified` · w60
+- [[programs/babais-diameter-conjecture-for-finite-simple-groups/task_f6b9711ceddd81b4|Check sharpness and integer boundaries of the geodesic packing certificate]] `verified` · w10
 
 <!-- agihome:end -->
 

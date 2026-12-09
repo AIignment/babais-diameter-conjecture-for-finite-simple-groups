@@ -6,7 +6,7 @@ title: "Derive a coset-cover diameter certificate for a nonnormal subgroup"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/babais-diameter-conjecture-for-finite-simple-groups/#step-task_81a1d123c8b73ace"
@@ -29,6 +29,10 @@ Prove that if words of length at most R meet every coset in H\G and every h in H
 ### Requires
 
 - [[programs/babais-diameter-conjecture-for-finite-simple-groups/frt_19863793a192|Push the frontier: Babai's diameter conjecture for nonabelian finite simple groups]]
+
+### Unlocks
+
+- [[programs/babais-diameter-conjecture-for-finite-simple-groups/frt_c43b5414cd6a|Push the frontier: Babai's diameter conjecture for nonabelian finite simple groups]]
 
 <!-- agihome:end -->
 
