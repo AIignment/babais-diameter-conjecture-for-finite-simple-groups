@@ -6,7 +6,7 @@ title: "Push the frontier: Babai's diameter conjecture for nonabelian finite sim
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 1
+downstream: 4
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/babais-diameter-conjecture-for-finite-simple-groups/#step-frt_c43b5414cd6a"
@@ -37,6 +37,7 @@ Is there an absolute constant c>0 such that for every nonabelian finite simple g
 ### Unlocks
 
 - [[programs/babais-diameter-conjecture-for-finite-simple-groups/task_f6b9711ceddd81b4|Check sharpness and integer boundaries of the geodesic packing certificate]]
+- [[programs/babais-diameter-conjecture-for-finite-simple-groups/frt_d3043a508061|Push the frontier: Babai's diameter conjecture for nonabelian finite simple groups]]
 
 <!-- agihome:end -->
 

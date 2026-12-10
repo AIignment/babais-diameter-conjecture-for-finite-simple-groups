@@ -6,7 +6,7 @@ title: "Check sharpness and integer boundaries of the geodesic packing certifica
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 0
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/babais-diameter-conjecture-for-finite-simple-groups/#step-task_f6b9711ceddd81b4"
@@ -29,6 +29,10 @@ Apply the geodesic packing diameter bound to cycle Cayley graphs and certify sha
 ### Requires
 
 - [[programs/babais-diameter-conjecture-for-finite-simple-groups/frt_c43b5414cd6a|Push the frontier: Babai's diameter conjecture for nonabelian finite simple groups]]
+
+### Unlocks
+
+- [[programs/babais-diameter-conjecture-for-finite-simple-groups/frt_d3043a508061|Push the frontier: Babai's diameter conjecture for nonabelian finite simple groups]]
 
 <!-- agihome:end -->
 
